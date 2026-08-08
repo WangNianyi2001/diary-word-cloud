@@ -1,0 +1,30 @@
+private/
+
+pages/
+output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model/training artifacts
+*.model
+*.vocab
+*.custom.json
+training_corpus.txt
+
+# Logs
+*.log
